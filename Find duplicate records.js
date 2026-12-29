@@ -1,10 +1,7 @@
-
-
-
 (function findPotentialDuplicatesFast() {
-    var tableName = 'cmdb_ci_business_app'; // Replace table name here
-    var fieldName = 'name'; // Replace field name
-    var displayField = 'name';
+    var tableName = ''; // Add table name 
+    var fieldName = ''; // Add field name
+    var displayField = 'name'; // Add display name 
     var similarityThreshold = 0.80; // 80% similarity
     var maxRecordsToScan = 2000;
 
